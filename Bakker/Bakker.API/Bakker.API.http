@@ -1,0 +1,6 @@
+@Bakker.API_HostAddress = http://localhost:5054
+
+GET {{Bakker.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
